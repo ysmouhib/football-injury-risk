@@ -4,9 +4,9 @@
 records and tested on a full season it had never seen.**
 
 It needs no GPS, no wellness questionnaires and no medical files: only injury history, appearances
-and basic player details that anyone can look up. It is a research project, not medical advice.
+and basic player details that anyone can look up. It is an exploratory statistical modeling project (implementation accelerated with AI coding tools around a pre-registered one-shot holdout protocol), not medical advice.
 
-This is the weekly half of a two-part system. The match-day half, [Football-live-injury-risk](https://github.com/ysmouhib/Football-live-injury-risk), starts from this model's risk at kick-off.
+This is the weekly half of a two-part concept; the companion match-day module (*Football-live-injury-risk*, private prototype) starts from this model's risk at kick-off.
 
 ## The result in one picture
 
